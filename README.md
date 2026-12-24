@@ -29,7 +29,7 @@ Mousecape replaces the macOS pointer with any cursor you like — static or anim
 - **Visibility effects** — inner shadow, outer glow and outer shadow help the pointer stand out on any background.
 - **Size hotkeys** — press a shortcut to resize one cursor instantly, anywhere on your Mac.
 - **Left-hand mode** — mirror every cursor with one switch.
-- **Stays applied** — a small menu bar helper puts your cursor back after sleep, display changes and restarts.
+- **Stays applied** — a small menu bar helper puts your cursor back after sleep and display changes. Turn on **General → Start at login** to keep it after a restart too.
 
 <p align="center">
   <img src="assets/home.png" width="720" alt="My Cursor page: cape preview, size and effects">
@@ -80,6 +80,8 @@ Small targets are hard to hit, especially with a large cursor or a trackpad. Cli
 | Click Assist | — | ✓ |
 | **Price** | **Free** | **US$1.99, one-time** |
 
+- **Try Pro free for 14 days.** The trial starts by itself the first time you open Mousecape, once per Mac. No payment details, no email.
+- When the trial ends, Click Assist stops. Everything in the Free column keeps working.
 - One payment, no subscription. Pro is active on one Mac at a time.
 - Switching Macs? Use **Move Pro to Another Mac** on the License page, then activate on the new one.
 - Lost your key? Use **Recover by email** on the License page.
@@ -92,10 +94,10 @@ Buy or activate Pro inside the app: **Mousecape → License**. Payment is handle
 
 ## Install
 
-1. [Download the latest `Mousecape-v….zip`](../../releases/latest) and double-click it to unzip.
+1. [Download the latest `Mousecape-v….zip`](../../releases/latest). Safari unzips it for you; if you see a `.zip` file in Downloads, double-click it.
 2. Drag **Mousecape.app** into your **Applications** folder.
 3. Double-click **Mousecape** to open it. The first time, follow **First launch: Open Anyway** below.
-4. To use Click Assist, click **Grant Accessibility…** on the Click Assist page and allow Mousecape in **System Settings → Privacy & Security → Accessibility**.
+4. To use Click Assist, click **Grant Access…** when Mousecape asks, or later on the **Click Assist** page. In the list that opens (**System Settings → Privacy & Security → Accessibility**), turn on **MousecapeHelper**. If it isn't in the list, click **+** and add it from the Finder window that Mousecape opens for you.
 
 ## First launch: Open Anyway
 
@@ -115,7 +117,7 @@ Mousecape is distributed outside the Mac App Store and hasn't been through Apple
   <img src="assets/open-anyway.png" width="500" alt="System Settings, Security section: Mousecape was blocked to protect your Mac, with an Open Anyway button">
 </p>
 
-**4. Confirm.** Enter your Mac login password (or use Touch ID) when asked. If macOS asks once more whether to open Mousecape, click **Open Anyway**. macOS remembers your choice, so you only do this once.
+**4. Confirm.** When macOS asks whether to open Mousecape, click **Open Anyway** again, then enter your Mac login password (or use Touch ID). macOS remembers your choice, so you only do this once.
 
 > The **Open Anyway** button only appears for about an hour after you try to open the app. If you don't see it, double-click Mousecape again, click **Done**, and go back to step 2.
 
@@ -136,14 +138,14 @@ Apple's guide: [Open a Mac app from an unknown developer](https://support.apple.
 
 ## Updates
 
-Mousecape checks this page for new versions: **Settings → About → Check for Updates**. It installs an update only if it's newer than your current version and signed by the same developer.
+Mousecape checks this page for new versions: **General → Updates → Check for Updates**. It installs an update only if it's newer than your current version and signed by the same developer.
 
 ## Help & feedback
 
 - Cursor not changing? If you changed the pointer colour in **System Settings → Accessibility → Display → Pointer**, click **Reset Color** there, then apply again.
 
 - Found a bug or have an idea? [Open an issue](../../issues).
-- Privacy: Mousecape doesn't collect data. Pro talks to the license server only to buy, activate and check your license — see the [privacy policy](PRIVACY.txt).
+- Privacy: Mousecape has no ads and no usage tracking. It contacts the license server to start your free trial at first launch, and to buy, activate and check Pro. The trial sends a one-way code for your Mac, never your name or email — see the [privacy policy](PRIVACY.txt).
 
 ## Credits
 

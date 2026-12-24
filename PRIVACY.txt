@@ -12,22 +12,36 @@ The entire distributed copy of Mousecape made available by Sdmj76 henceforth
 
 Information Collection and Use
 
-The app does not collect or share any information. If files produced by the app
+Apart from the license and update checks described below, the app does not collect or share any information. If files produced by the app
     with personal information are shared it is because a file was shared by the creator.
 
 The app does not use third party services that may collect information used to identify you.
 
+Free Pro trial
+
+The first time you open the app, it contacts the Mousecape license server to start a free
+    14-day Mousecape Pro trial. It sends a one-way hash of your Mac's hardware ID, so that each
+    Mac gets one trial, and a public key generated on your Mac. It does not send your name,
+    your email address or the hardware ID itself. While the trial is active, the app checks it
+    with the server every few hours.
+For the trial, the license server stores: that hardware hash, a hash of the public key, a
+    random trial number, and the trial's start and end dates.
+
 Mousecape Pro (optional, only if you buy or activate it)
 
-Builds that offer Mousecape Pro contact the Mousecape license server only when you use Pro:
-    buying, activating a key, moving Pro to another Mac, recovering a key by email, and an
-    automatic license check about once a month while Pro is active. If you never use Pro, the
-    app makes no license-server connection.
-The license server stores: your purchase email and payment status (from Stripe, the payment
+If you buy or activate Pro, the app also contacts the license server for: buying, activating a
+    key, moving Pro to another Mac, recovering a key by email, and an automatic license check
+    about once a month while Pro is active.
+For Pro, the license server stores: your purchase email and payment status (from Stripe, the payment
     processor), a hash of your license key, and a public key that identifies the Mac where Pro
     is active (generated on your Mac; the private key never leaves it). Payments are handled
     entirely by Stripe; card details never reach Mousecape. License emails are sent through
     Resend.
+
+Update checks
+
+About once a day the app asks GitHub whether a newer version is available. You can turn this
+    off under General, Updates. Like any website, GitHub sees your IP address when this happens.
 
 Log Data
 
