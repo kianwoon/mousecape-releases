@@ -23,7 +23,7 @@ Mousecape does four things for your pointer:
 |---|---|:---:|
 | [**Custom cursors**](#1-custom-cursors) | Any design, any size up to 96× | Free |
 | [**Click Assist**](#2-click-assist) | A near miss still hits the button | Pro |
-| [**Marker & Rings**](#3-marker--rings) | See where you're pointing, and what you'll hit | Pro |
+| [**Marker & Rings**](#3-marker--rings) | See where you're pointing and what you'll hit, with your own marker look and running light | Pro |
 | [**Shortcuts**](#4-shortcuts) | Resize a cursor with one key press | Free |
 
 ## 1. Custom cursors
@@ -97,16 +97,26 @@ Good for:
 - **Finding the pointer in a page of text**, or across two or three screens.
 - **Precise work**, with a crosshair centred on the exact tip of the pointer.
 
-What you get:
+**Only where you want it.** Show the marker on every cursor, or just some, such as the text cursor. It can stay on with Click Assist off, and needs no special permission.
 
-- **Six marker styles**, in any colour, from half size to 48×.
-- **A running light** that runs around the marker or the rings, with its own speed and glow.
-- **Only where you want it.** Show the marker on every cursor, or just some, such as the text cursor.
-- **It works on its own.** The marker can stay on with Click Assist off, and needs no special permission.
+### Design your own marker, then light it up
 
 <p align="center">
-  <img src="assets/marker-styles.png" width="760" alt="Marker styles: Classic, Open crosshair, Dotted open crosshair, Dot, Ring sight and Brackets">
+  <img src="assets/marker-look.gif" width="760" alt="Six marker styles with a light running along each one, and examples of color, size, thickness, contrast outline, glow and speed">
 </p>
+
+**Marker look:** make it bold for an audience, or barely there for your own work.
+
+- **Six styles**: Classic, Open crosshair, Dotted open crosshair, Dot, Ring sight and Brackets.
+- **Any colour**, including see-through ones.
+- **Size** from 0.5× to 48×, and **thickness** from 0.5× to 8×.
+- **Contrast outline**, so it shows on light and dark backgrounds.
+
+**Running light:** movement catches the eye, so even a small marker is easier to spot.
+
+- **A glowing light runs along the marker**; on the Dot, it ripples outward.
+- **The rings can have it too.** Turn it on for the marker, the solid target ring and the dashed ring separately.
+- **Set the speed**, from a slow drift at 0.25× to a quick 4×, **and the glow**, from none to 3×.
 
 <details>
 <summary>See the Marker & Rings page</summary>
@@ -145,7 +155,7 @@ How it works:
 | Windows cursor import | ✓ | ✓ |
 | Shortcuts | ✓ | ✓ |
 | Click Assist | — | ✓ |
-| Marker & Rings | — | ✓ |
+| Marker & Rings, marker look, running light | — | ✓ |
 | **Price** | **Free** | **US$1.99, one-time** |
 
 - **Try Pro free for 14 days.** The trial starts by itself the first time you open Mousecape, once per Mac. No payment details, no email.
