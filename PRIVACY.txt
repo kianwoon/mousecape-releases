@@ -59,6 +59,39 @@ Mousecape uses these outside services. Each one handles the information it recei
 - Resend: delivers license emails. It receives your email address and the email itself, which contains
     your license key or a recovery link.
 
+How Long Data Is Kept
+
+- Purchases and licenses: your purchase email, the amount and payment status, your license record, the
+    public keys of the Macs you used Pro on, and a history of activations, license checks and license
+    emails. Pro is a lifetime license, so these are kept for as long as the license exists. After a refund
+    they are kept for accounting and payment disputes. They are not deleted automatically; you can ask me
+    to delete them.
+- Purchases you start but don't finish: a public key from your Mac, Stripe's reference number and, if
+    Stripe passes it on, your email address. These are not deleted automatically either.
+- Trials: the trial record is kept with no end date, so that each Mac gets only one trial. It does not
+    contain your name or email address.
+- One-time codes: the codes the app uses to talk to the license server expire within minutes and are
+    cleared automatically as new ones are issued.
+- Backups: deleted data can remain in the license server's backups for up to 30 days.
+- On your Mac: your license files stay in the Library/Application Support/Mousecape/Licensing folder in
+    your home folder until you delete them.
+
+Asking for Your Data to Be Deleted
+
+Write to wiserly@hotmail.com and say what you would like deleted. I will reply within one month.
+
+- If you bought Pro, write from your purchase email address so that I can find your record and know it is
+    yours. You can choose to have only your email address removed: Pro keeps working, but I can no longer
+    send you your key or a recovery link. Or you can have the whole record deleted: Pro then stops
+    working within about 37 days and can't be recovered.
+- If your payment is refunded or disputed after that, Stripe sends me its details again, including your
+    email address, and a new record is created. You can ask me to delete that one too.
+- A trial record has no name or email address, so I can't tell which one is yours. Write to me and I will
+    explain how to find its number on your Mac. If you keep using the app, it can create a new record.
+- Stripe and Resend hold their own records of your payment and license emails. Tell me if your request
+    covers those too, and I will tell you what can be removed there.
+- If I have to keep something by law, such as a payment record, I will tell you.
+
 Children’s Privacy
 
 These Services do not address anyone under the age of 13. Parents and guardians
