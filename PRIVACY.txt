@@ -1,13 +1,13 @@
 
 Privacy Policy
 
-Sdmj76 built the Mousecape app as an Open Source app. This SERVICE is provided by Sdmj76 at no cost and is intended for use as is.
+Kian Woon Wong provides this version of the Mousecape app. It builds on the open-source Mousecape by Alex Zielenski and the SwiftUI redesign by sdmj76. The app is free, with an optional paid Pro version, and is intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 
 If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
 
-The entire distributed copy of Mousecape made available by Sdmj76 henceforth
+The entire distributed copy of Mousecape made available by Kian Woon Wong henceforth
     shall be referred to as "the app".
 
 Information Collection and Use
@@ -63,8 +63,8 @@ I may update our Privacy Policy from time to time. Thus, you are advised to revi
 
 Since I have no means of notifying you of updates it is incumbent upon you to visit when you download a new version of Mousecape.
 
-This policy is effective as of 2025-12-28
+This policy is effective as of 2026-12-25
 
 Contact Us
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at leeherry2068291615@gmail.com. 
+If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at wiserly@hotmail.com.
