@@ -15,7 +15,7 @@ Information Collection and Use
 Apart from the license and update checks described below, the app does not collect or share any information. If files produced by the app
     with personal information are shared it is because a file was shared by the creator.
 
-The app does not use third party services that may collect information used to identify you.
+The app has no ads and no usage tracking. It relies on a few outside services, listed under Service Providers below.
 
 Free Pro trial
 
@@ -49,7 +49,15 @@ The app collects no logs.
 
 Service Providers
 
-Mousecape has no third party affiliates.
+Mousecape uses these outside services. Each one handles the information it receives under its own privacy policy.
+
+- GitHub: hosts the app's downloads and update checks. It sees your IP address when the app checks for
+    or downloads an update.
+- Cloudflare: runs the license server and stores its data. It sees your IP address when the app contacts
+    the license server, and holds the trial and license information described above.
+- Stripe: takes payment if you buy Pro. It receives your email address and the payment details you enter.
+- Resend: delivers license emails. It receives your email address and the email itself, which contains
+    your license key or a recovery link.
 
 Children’s Privacy
 
