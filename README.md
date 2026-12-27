@@ -43,7 +43,7 @@ What you get:
 - **A size for each one**, from 0.5× to 96×, or one size for all.
 - **An easy editor.** Drag in an image or GIF, set the click point and preview it before you apply.
 - **Windows import.** Choose a cursor pack's folder (`.cur` and `.ani` files with their `install.inf`) and Mousecape matches them to the Mac cursors.
-- **Effects.** An inner shadow, outer glow or outer shadow helps the pointer stand out on any background.
+- **Effects.** A 3D effect gives the pointer depth, lit from above with a soft shadow below. An inner shadow, outer glow or outer shadow helps it stand out on any background.
 - **Left-hand mode.** Mirror every cursor with one switch.
 - **It stays put.** A small menu bar helper brings your cursor back after sleep and display changes. Turn on **General → Start at login** to keep it after a restart too.
 
